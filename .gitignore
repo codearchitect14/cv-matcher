@@ -6,6 +6,8 @@
 # Node artifact files
 node_modules/
 dist/
+.venv/
+.new_venv/
 
 # Compiled Java class files
 *.class
@@ -56,3 +58,4 @@ venv/
 *.pyc
 __pycache__/
 embeddings/faiss_index
+config.bat
